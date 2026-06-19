@@ -1,0 +1,12 @@
+D:\user\Documents\DBE\gestaoalunos2026.2\src\main\java\br\com\anna\gestaoalunos2026\controller\AlunoController.java
+D:\user\Documents\DBE\gestaoalunos2026.2\src\main\java\br\com\anna\gestaoalunos2026\controller\TesteExcecoesController.java
+D:\user\Documents\DBE\gestaoalunos2026.2\src\main\java\br\com\anna\gestaoalunos2026\exceptions\AcessoNaoAutorizadoException.java
+D:\user\Documents\DBE\gestaoalunos2026.2\src\main\java\br\com\anna\gestaoalunos2026\exceptions\ExceptionResponse.java
+D:\user\Documents\DBE\gestaoalunos2026.2\src\main\java\br\com\anna\gestaoalunos2026\exceptions\RequisicaoInvalidaException.java
+D:\user\Documents\DBE\gestaoalunos2026.2\src\main\java\br\com\anna\gestaoalunos2026\exceptions\ResourceNotFoundException.java
+D:\user\Documents\DBE\gestaoalunos2026.2\src\main\java\br\com\anna\gestaoalunos2026\Gestaoalunos2026Application.java
+D:\user\Documents\DBE\gestaoalunos2026.2\src\main\java\br\com\anna\gestaoalunos2026\handle\CustomExceptionHandler.java
+D:\user\Documents\DBE\gestaoalunos2026.2\src\main\java\br\com\anna\gestaoalunos2026\model\Aluno.java
+D:\user\Documents\DBE\gestaoalunos2026.2\src\main\java\br\com\anna\gestaoalunos2026\repositories\AlunoRepository.java
+D:\user\Documents\DBE\gestaoalunos2026.2\src\main\java\br\com\anna\gestaoalunos2026\services\AlunoService.java
+D:\user\Documents\DBE\gestaoalunos2026.2\src\main\java\br\com\anna\gestaoalunos2026\services\ValidaIdService.java
